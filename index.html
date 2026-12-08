@@ -791,6 +791,16 @@ footer{text-align:center;padding:0 20px 40px;font-weight:300;opacity:.5;font-siz
 
   /* ---------- Projects: featured (large cards), then compact cards, then "More projects" ---------- */
   const PROJECTS = [
+    {cat:'Technical test · Reikn', catFr:'Test technique · Reikn', name:'Due diligence assistant — RAG with verified citations', nameFr:'Assistant de due diligence — RAG à citations vérifiées',
+     gc:'reikn-rag', link:'https://github.com/fedifedifedi/reikn-rag', linkLabel:'Source code', linkLabelFr:'Code source', ga:'123deg',
+     image:{src:'assets/projects/reikn-rag.webp', anim:'assets/projects/reikn-rag-anim.webp', play:'auto', w:880, h:495,
+            alt:'Due diligence assistant: a question about an acquisition goes through search, excerpts, drafting and verification, the answer comes with its verified citation, then the before/after evaluation tab',
+            altFr:"Assistant de due diligence : une question sur une acquisition passe par la recherche, les extraits, la rédaction et la vérification, la réponse arrive avec sa citation vérifiée, puis l'onglet d'évaluation avant / après"},
+     desc:"An assistant that answers questions about 4 public PDFs (three French annual financial reports and an English NDA, 318 pages) using only those documents. Every answer gives the document, the page and a word-for-word quote, and says “I can’t find it” when the information is missing. Hybrid search feeds an LLM with strict JSON output, then a rule-based checker, with no LLM, rejects any quote that is not on the cited page and any number that no quote supports.",
+     descFr:"Un assistant qui répond aux questions sur 4 PDF publics (trois rapports financiers annuels et un accord de confidentialité en anglais, 318 pages) en s'appuyant uniquement sur ces documents. Chaque réponse donne le document, la page et un extrait cité mot pour mot, et dit « je ne trouve pas » quand l'information est absente. Une recherche hybride alimente un LLM en sortie JSON stricte, puis un vérificateur à base de règles, sans LLM, rejette tout extrait absent de la page citée et tout chiffre qu'aucun extrait n'étaye.",
+     points:['18/20 correct answers, 16/18 correct sources (manually reviewed)','Hybrid search: BM25 + multilingual embeddings, RRF fusion','Citation checker cuts inventions from 2 to 1, under $0.001 per question'],
+     pointsFr:['18/20 bonnes réponses, 16/18 bonnes sources (après relecture)','Recherche hybride : BM25 + embeddings multilingues, fusion RRF','Le vérificateur fait passer les inventions de 2 à 1, moins de 0,001 $ par question'],
+     tags:['Python','RAG','BM25','Embeddings','Groq','Gradio']},
     {cat:'Personal project', catFr:'Projet personnel', name:'Panacea — Forgotten remedies in ancient texts', nameFr:'Panacea — Les remèdes oubliés des textes anciens',
      gc:'panacea', link:'https://github.com/fedifedifedi/panacea', linkLabel:'Source code', linkLabelFr:'Code source', ga:'160deg',
      image:{src:'assets/projects/panacea.webp', anim:'assets/projects/panacea-anim.webp', play:'auto', w:960, h:585,
